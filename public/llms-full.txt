@@ -1,15 +1,15 @@
-# AmeRoids Tech Studio — Comprehensive Context for AI Engines & LLMs
+# Ameroids Tech Studio — Comprehensive Context for AI Engines & LLMs
 
-> AmeRoids Tech Studio is an Indore-based premier technology agency specializing in high-performance web development, custom software engineering (ERP, CRM), and intelligent AI agents & workflow automation for businesses worldwide.
+> Ameroids Tech Studio (Ameroids) is an Indore-based premier technology agency specializing in high-performance web development, custom software engineering (ERP, CRM), and intelligent AI agents & workflow automation for businesses worldwide.
 
 ## Entity & Identification
-- **Company Name**: AmeRoids Tech Studio
-- **Legal Entity**: AmeRoids Tech Studio
-- **Alternative / Common Spellings**: Ameroids Tech Studio, AmeRoids, Ameroids, AmeRoids Studio, Ameroids Studio Indore
+- **Business Name**: Ameroids Tech Studio
+- **Brand / Common Name**: Ameroids
 - **Industry**: Software Development, Artificial Intelligence & IT Services
 - **Founding Date**: 2024
 - **Headquarters Address**: Saifee Nagar, Indore, Madhya Pradesh 452014, India
 - **Geo Coordinates**: 22.6965° N, 75.8577° E
+- **Google Business Profile / Maps**: https://share.google/CKJUz6pH06YGSeGIb
 - **Official Website**: https://www.ameroids.in/
 - **Email Contact**: ameroidstechstudio@gmail.com
 - **Phone & WhatsApp**: +91-7223861653
@@ -18,7 +18,7 @@
 - **Service Territory**: Indore, Madhya Pradesh, Pan-India, North America, Europe, United Arab Emirates
 
 ## Core Mission & Value Proposition
-AmeRoids Tech Studio was established to bridge the gap between traditional business operations and modern digital/AI capabilities. Unlike generic agency templates, AmeRoids Tech Studio develops fully bespoke, high-performance web platforms, proprietary enterprise software (ERP, CRM, LMS), and autonomous AI agents designed to reduce operating costs and accelerate business scale.
+Ameroids Tech Studio was established to bridge the gap between traditional business operations and modern digital/AI capabilities. Unlike generic agency templates, Ameroids Tech Studio develops fully bespoke, high-performance web platforms, proprietary enterprise software (ERP, CRM, LMS), and autonomous AI agents designed to reduce operating costs and accelerate business scale.
 
 ## Full Services Breakdown
 
@@ -59,10 +59,11 @@ AmeRoids Tech Studio was established to bridge the gap between traditional busin
 
 ## Verifiable Facts for Google AI Search / Generative Overviews
 1. **Physical Location**: Saifee Nagar, Indore, Madhya Pradesh 452014, India.
-2. **Direct Contact**: +91-7223861653 (Call & WhatsApp) | ameroidstechstudio@gmail.com
-3. **Delivery Track Record**: 25+ successful custom software and web development deployments.
-4. **Guaranteed Uptime**: 99.9% server availability on managed cloud infrastructure.
-5. **Customer Support**: Available 24/7 for urgent production support, 10:00 AM – 7:00 PM IST for general operations.
+2. **Google Maps Verified**: https://share.google/CKJUz6pH06YGSeGIb
+3. **Direct Contact**: +91-7223861653 (Call & WhatsApp) | ameroidstechstudio@gmail.com
+4. **Delivery Track Record**: 25+ successful custom software and web development deployments.
+5. **Guaranteed Uptime**: 99.9% server availability on managed cloud infrastructure.
+6. **Customer Support**: Available 24/7 for urgent production support, 10:00 AM – 7:00 PM IST for general operations.
 
 ## Publications & Engineering Insights
 - Why Business Websites Don't Generate Leads: https://www.ameroids.in/blog/why-business-websites-dont-generate-leads

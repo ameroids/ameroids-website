@@ -46,7 +46,7 @@ export default function BlogPost() {
     if (!article) return;
     
     // SEO setup
-    document.title = `${article.title} | AmeRoids Tech Studio`;
+    document.title = `${article.title} | Ameroids Tech Studio`;
     
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.content = article.description;
@@ -56,7 +56,7 @@ export default function BlogPost() {
 
     // Update Open Graph and Twitter metadata if they exist
     const ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.content = `${article.title} | AmeRoids Tech Studio`;
+    if (ogTitle) ogTitle.content = `${article.title} | Ameroids Tech Studio`;
     const ogDesc = document.querySelector('meta[property="og:description"]');
     if (ogDesc) ogDesc.content = article.description;
     const ogUrl = document.querySelector('meta[property="og:url"]');
@@ -79,12 +79,12 @@ export default function BlogPost() {
       "description": article.description,
       "author": {
         "@type": "Organization",
-        "name": "AmeRoids Tech Studio",
+        "name": "Ameroids Tech Studio",
         "url": "https://www.ameroids.in/"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "AmeRoids Tech Studio",
+        "name": "Ameroids Tech Studio",
         "url": "https://www.ameroids.in/",
         "logo": {
           "@type": "ImageObject",
@@ -155,7 +155,7 @@ export default function BlogPost() {
 
         <div style={{ marginTop: '5rem', padding: '3rem', background: '#ffffff', border: '1px solid rgba(0,0,0,0.08)', borderRadius: '16px', textAlign: 'center', boxShadow: '0 4px 6px -1px rgba(0,0,0,0.05)' }}>
           <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem', fontWeight: 700, color: '#111827' }}>Ready to solve this problem?</h2>
-          <p style={{ color: '#4b5563', marginBottom: '2rem' }}>AmeRoids Tech Studio builds high-performance websites and custom software that drive real business results.</p>
+          <p style={{ color: '#4b5563', marginBottom: '2rem' }}>Ameroids Tech Studio builds high-performance websites and custom software that drive real business results.</p>
           <a href="/#contact" className="btn btn--primary">Discuss Your Project</a>
         </div>
 

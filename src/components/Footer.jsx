@@ -29,7 +29,7 @@ export default function Footer() {
       <div className="container footer__grid">
         <div className="footer__brand">
           <div className="footer__logo">
-            <img src="/final-logo1.png" alt="AmeRoids Tech Studio Logo" height="64" />
+            <img src="/final-logo1.png" alt="Ameroids Logo" height="64" />
             <div>
               <strong>{company.name}</strong>
               <small>{company.tagline}</small>
@@ -40,6 +40,7 @@ export default function Footer() {
           </p>
           <div style={{ fontSize: '0.85rem', opacity: 0.8, display: 'flex', flexDirection: 'column', gap: '4px', margin: '0.75rem 0' }}>
             <span>📍 Saifee Nagar, Indore, Madhya Pradesh 452014, India</span>
+            <span>🗺️ <a href="https://share.google/CKJUz6pH06YGSeGIb" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>View on Google Maps</a></span>
             <span>📞 <a href="tel:+917223861653" style={{ color: 'inherit', textDecoration: 'none' }}>+91 7223861653</a></span>
             <span>✉️ <a href="mailto:ameroidstechstudio@gmail.com" style={{ color: 'inherit', textDecoration: 'none' }}>ameroidstechstudio@gmail.com</a></span>
           </div>

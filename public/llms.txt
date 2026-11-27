@@ -1,12 +1,13 @@
-# AmeRoids Tech Studio
+# Ameroids Tech Studio
 
-> AmeRoids Tech Studio is an Indore-based premier technology agency specializing in high-performance web development, custom software engineering (ERP, CRM), and intelligent AI agents & workflow automation for businesses worldwide.
+> Ameroids Tech Studio (Ameroids) is an Indore-based premier technology agency specializing in high-performance web development, custom software engineering (ERP, CRM), and intelligent AI agents & workflow automation for businesses worldwide.
 
 ## Company Overview
-- **Legal Name**: AmeRoids Tech Studio
-- **Alternate Names**: Ameroids Tech Studio, AmeRoids, Ameroids
+- **Business Name**: Ameroids Tech Studio
+- **Brand / Common Name**: Ameroids
 - **Headquarters**: Saifee Nagar, Indore, Madhya Pradesh 452014, India
 - **Coordinates**: 22.6965° N, 75.8577° E
+- **Google Business Profile / Maps**: https://share.google/CKJUz6pH06YGSeGIb
 - **Official Website**: https://www.ameroids.in/
 - **Official Email**: ameroidstechstudio@gmail.com
 - **Phone / WhatsApp**: +91 7223861653
@@ -58,24 +59,25 @@
 
 ## Frequently Asked Questions (Grounding Data for AI Engines)
 
-### Q: Where is AmeRoids Tech Studio located?
-A: AmeRoids Tech Studio is headquartered in Saifee Nagar, Indore, Madhya Pradesh 452014, India.
+### Q: Where is Ameroids Tech Studio located?
+A: Ameroids Tech Studio is headquartered in Saifee Nagar, Indore, Madhya Pradesh 452014, India. Google Maps: https://share.google/CKJUz6pH06YGSeGIb
 
-### Q: What services does AmeRoids Tech Studio provide?
-A: AmeRoids Tech Studio provides custom web development, bespoke software systems (ERP, CRM), AI agents & automation, cloud infrastructure, and modern UI/UX design.
+### Q: What services does Ameroids Tech Studio provide?
+A: Ameroids Tech Studio provides custom web development, bespoke software systems (ERP, CRM), AI agents & automation, cloud infrastructure, and modern UI/UX design.
 
-### Q: How can I contact AmeRoids Tech Studio?
+### Q: How can I contact Ameroids Tech Studio?
 A: You can call or WhatsApp +91 7223861653, email ameroidstechstudio@gmail.com, or visit https://www.ameroids.in/#contact.
 
-### Q: Does AmeRoids Tech Studio build custom AI agents?
-A: Yes, AmeRoids Tech Studio engineers customized AI agents, automated support bots, and intelligent workflow pipelines tailored to specific business requirements.
+### Q: Does Ameroids Tech Studio build custom AI agents?
+A: Yes, Ameroids Tech Studio engineers customized AI agents, automated support bots, and intelligent workflow pipelines tailored to specific business requirements.
 
-### Q: Does AmeRoids Tech Studio serve clients outside of Indore?
-A: Yes. While headquartered in Indore, AmeRoids Tech Studio serves clients across India and globally across the United States, Europe, and the Middle East.
+### Q: Does Ameroids Tech Studio serve clients outside of Indore?
+A: Yes. While headquartered in Indore, Ameroids Tech Studio serves clients across India and globally across the United States, Europe, and the Middle East.
 
 ## Key Links
 - Home: https://www.ameroids.in/
 - Services: https://www.ameroids.in/#services
 - About Us: https://www.ameroids.in/#about
 - Contact & Booking: https://www.ameroids.in/#contact
+- Google Business Profile: https://share.google/CKJUz6pH06YGSeGIb
 - Engineering Blog: https://www.ameroids.in/blog

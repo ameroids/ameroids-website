@@ -4,7 +4,7 @@ import { blogArticles } from '../data/blog.js';
 
 export default function BlogIndex() {
   useEffect(() => {
-    document.title = "AmeRoids Tech Studio Blog | Software, Websites & AI";
+    document.title = "Ameroids Tech Studio Blog | Software, Websites & AI";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.content = "Practical insights on software development, websites, AI automation, cybersecurity, performance, and digital technology for modern businesses.";
     

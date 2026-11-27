@@ -1,15 +1,15 @@
 export const knowledgeBase = [
   {
     tags: ["hello", "hi", "hey", "greetings", "morning"],
-    response: "Hello! I am Elara, the AI assistant for AmeRoids Tech Studio. I've analyzed our entire database and I'm ready to help you with anything from our services and pricing to our Indore headquarters and technical expertise. What can I assist you with today?"
+    response: "Hello! I am Elara, the AI assistant for Ameroids Tech Studio (Ameroids). I've analyzed our entire database and I'm ready to help you with anything from our services and pricing to our Indore headquarters and technical expertise. What can I assist you with today?"
   },
   {
     tags: ["who are you", "what are you", "elara", "chatgpt", "ai", "bot", "ameroids"],
-    response: "I am Elara, an advanced AI assistant built specifically for AmeRoids Tech Studio. AmeRoids Tech Studio is a modern technology studio based in Saifee Nagar, Indore, specializing in custom software development, web applications, and AI agent automation."
+    response: "I am Elara, an advanced AI assistant built specifically for Ameroids Tech Studio (Ameroids). Ameroids is a modern technology studio based in Saifee Nagar, Indore, specializing in custom software development, web applications, and AI agent automation."
   },
   {
     tags: ["services", "what do you do", "offerings", "build", "create", "help"],
-    response: "AmeRoids Tech Studio is a full-cycle technology agency based in Indore, India. Our primary services include:\n\n1. Custom Software Development (ERP, CRM, School & Hospital Systems)\n2. Artificial Intelligence Integration & AI Agents (LLMs, Workflow Automations)\n3. High-Performance Web Development (Corporate, E-Commerce, SaaS Portals)\n4. Cloud Infrastructure & DevOps (AWS, GCP, Azure, 99.9% Uptime)\n5. UI/UX Design & 3D Interactive Experiences (WebGL, Three.js)\n\nWe engineer scalable digital solutions for startups and enterprises worldwide."
+    response: "Ameroids Tech Studio is a full-cycle technology agency based in Indore, India. Our primary services include:\n\n1. Custom Software Development (ERP, CRM, School & Hospital Systems)\n2. Artificial Intelligence Integration & AI Agents (LLMs, Workflow Automations)\n3. High-Performance Web Development (Corporate, E-Commerce, SaaS Portals)\n4. Cloud Infrastructure & DevOps (AWS, GCP, Azure, 99.9% Uptime)\n5. UI/UX Design & 3D Interactive Experiences (WebGL, Three.js)\n\nWe engineer scalable digital solutions for startups and enterprises worldwide."
   },
 
   {
@@ -18,11 +18,11 @@ export const knowledgeBase = [
   },
   {
     tags: ["contact", "email", "phone", "address", "location", "meet", "reach", "where", "indore", "saifee"],
-    response: "We'd love to discuss your project! \n\n📍 Location: Saifee Nagar, Indore, Madhya Pradesh 452014, India\n📧 Email: ameroidstechstudio@gmail.com\n📞 Phone/WhatsApp: +91-7223861653\n⏰ Hours: Monday - Saturday, 10:00 AM - 7:00 PM IST\n\nYou can also use the contact form at the bottom of our website to send us a direct message."
+    response: "We'd love to discuss your project! \n\n📍 Location: Saifee Nagar, Indore, Madhya Pradesh 452014, India\n🗺️ Google Maps: https://share.google/CKJUz6pH06YGSeGIb\n📧 Email: ameroidstechstudio@gmail.com\n📞 Phone/WhatsApp: +91-7223861653\n⏰ Hours: Monday - Saturday, 10:00 AM - 7:00 PM IST\n\nYou can also use the contact form at the bottom of our website to send us a direct message."
   },
   {
     tags: ["founder", "team", "ceo", "who owns", "about us"],
-    response: "AmeRoids Tech Studio was founded by a team of passionate engineers and AI specialists based in Indore. We are a tight-knit group of senior developers, AI researchers, and designers dedicated to building high-performance software and AI systems for businesses across India and globally."
+    response: "Ameroids Tech Studio was founded by a team of passionate engineers and AI specialists based in Indore. We are a tight-knit group of senior developers, AI researchers, and designers dedicated to building high-performance software and AI systems for businesses across India and globally."
   },
   {
     tags: ["process", "how it works", "workflow", "steps", "timeline"],
