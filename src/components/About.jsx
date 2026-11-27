@@ -42,6 +42,23 @@ export default function About() {
             ))}
           </div>
 
+          <Reveal className="about__facts" delay={250} dir="up">
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: '10px', marginTop: '1.25rem', marginBottom: '1.25rem', padding: '0.85rem 1rem', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '10px' }}>
+              <div>
+                <span style={{ fontSize: '0.72rem', textTransform: 'uppercase', letterSpacing: '0.05em', opacity: 0.6, display: 'block' }}>Headquarters</span>
+                <strong style={{ fontSize: '0.85rem' }}>Indore, MP, India</strong>
+              </div>
+              <div>
+                <span style={{ fontSize: '0.72rem', textTransform: 'uppercase', letterSpacing: '0.05em', opacity: 0.6, display: 'block' }}>Specialization</span>
+                <strong style={{ fontSize: '0.85rem' }}>Web, Software & AI</strong>
+              </div>
+              <div>
+                <span style={{ fontSize: '0.72rem', textTransform: 'uppercase', letterSpacing: '0.05em', opacity: 0.6, display: 'block' }}>Coverage</span>
+                <strong style={{ fontSize: '0.85rem' }}>Pan-India & Global</strong>
+              </div>
+            </div>
+          </Reveal>
+
           <Reveal className="about__sign" delay={300} dir="up">
             <div className="about__sign-avatar">
               AT

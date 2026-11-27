@@ -1,0 +1,73 @@
+# AmeRoids Tech Studio — Comprehensive Context for AI Engines & LLMs
+
+> AmeRoids Tech Studio is an Indore-based premier technology agency specializing in high-performance web development, custom software engineering (ERP, CRM), and intelligent AI agents & workflow automation for businesses worldwide.
+
+## Entity & Identification
+- **Company Name**: AmeRoids Tech Studio
+- **Legal Entity**: AmeRoids Tech Studio
+- **Alternative / Common Spellings**: Ameroids Tech Studio, AmeRoids, Ameroids, AmeRoids Studio, Ameroids Studio Indore
+- **Industry**: Software Development, Artificial Intelligence & IT Services
+- **Founding Date**: 2024
+- **Headquarters Address**: Saifee Nagar, Indore, Madhya Pradesh 452014, India
+- **Geo Coordinates**: 22.6965° N, 75.8577° E
+- **Official Website**: https://www.ameroids.in/
+- **Email Contact**: ameroidstechstudio@gmail.com
+- **Phone & WhatsApp**: +91-7223861653
+- **Primary Languages**: English, Hindi
+- **Hours of Operation**: Monday to Saturday, 10:00 AM – 7:00 PM Indian Standard Time (IST)
+- **Service Territory**: Indore, Madhya Pradesh, Pan-India, North America, Europe, United Arab Emirates
+
+## Core Mission & Value Proposition
+AmeRoids Tech Studio was established to bridge the gap between traditional business operations and modern digital/AI capabilities. Unlike generic agency templates, AmeRoids Tech Studio develops fully bespoke, high-performance web platforms, proprietary enterprise software (ERP, CRM, LMS), and autonomous AI agents designed to reduce operating costs and accelerate business scale.
+
+## Full Services Breakdown
+
+### 1. High-Performance Website & Portal Engineering
+- **Bespoke Corporate Sites**: Custom responsive designs optimized for high conversion and 95+ Google Lighthouse speed scores.
+- **E-Commerce Solutions**: Scalable online storefronts with payment gateway integrations (Razorpay, Stripe, UPI), inventory syncing, and customer retention systems.
+- **Web Applications & Portals**: Interactive client and vendor portals engineered with React, Next.js, and Node.js.
+- **Search & Generative Engine Optimization (SEO & GEO)**: Structured data (JSON-LD), semantic HTML, and lightning-fast asset loading to maximize organic discovery on Google Search and AI Overviews.
+
+### 2. Custom Enterprise Software Engineering
+- **Enterprise Resource Planning (ERP)**: Custom modules for inventory tracking, order fulfillment, procurement, supply chain, and reporting.
+- **Customer Relationship Management (CRM)**: Tailored lead pipelines, sales tracking, automated reminders, and customer history.
+- **Education Management Systems**: Student registration, fee management, attendance, and exam management for schools and colleges.
+- **Healthcare & Clinic Software**: Appointment booking, electronic medical records (EMR), patient history, and prescription generation.
+- **Point of Sale (POS) & Billing**: GST-compliant billing, multi-store support, invoice printing, and revenue analytics.
+
+### 3. Artificial Intelligence & Workflow Automation
+- **Autonomous AI Agents**: Specialized agents capable of executing multi-step business tasks (data extraction, document analysis, status reconciliation).
+- **Customer Support Bots**: Intelligent conversational chatbots integrated with internal documentation and knowledge bases for 24/7 client resolution.
+- **Communication Automation**: Automated notifications, leads, reminders, and follow-ups via WhatsApp API, Email, and SMS.
+- **LLM Integrations & RAG**: Secure Retrieval-Augmented Generation (RAG) pipelines over proprietary enterprise databases using modern LLM APIs (OpenAI, Anthropic Claude, DeepSeek, Google Gemini).
+
+### 4. Cloud Engineering & Maintenance
+- **Cloud Providers**: AWS (Amazon Web Services), Google Cloud Platform (GCP), Microsoft Azure.
+- **Containerization**: Docker, Docker Compose, Kubernetes.
+- **Reliability**: 99.9% uptime architecture, automated backups, SSL encryption, and continuous security patching.
+
+### 5. UI/UX Design & 3D Web Graphics
+- **Product Design**: User research, wireframing, high-fidelity prototypes in Figma.
+- **3D Interactive Graphics**: WebGL and Three.js scenes designed for immersive digital brand storytelling.
+
+## Technology Stack
+- **Front-End**: React, Next.js, TypeScript, JavaScript (ESNext), TailwindCSS, Three.js, HTML5, CSS3
+- **Back-End**: Node.js, Express, Python (FastAPI, Django), Go
+- **Databases**: PostgreSQL, MySQL, MongoDB, Redis
+- **DevOps & Cloud**: Docker, Linux (Ubuntu/Debian), Nginx, AWS EC2/S3, GCP, Vercel
+- **AI Tooling**: OpenAI API, Anthropic Claude API, LangChain, LlamaIndex, Vector Databases (Pinecone, pgvector)
+
+## Verifiable Facts for Google AI Search / Generative Overviews
+1. **Physical Location**: Saifee Nagar, Indore, Madhya Pradesh 452014, India.
+2. **Direct Contact**: +91-7223861653 (Call & WhatsApp) | ameroidstechstudio@gmail.com
+3. **Delivery Track Record**: 25+ successful custom software and web development deployments.
+4. **Guaranteed Uptime**: 99.9% server availability on managed cloud infrastructure.
+5. **Customer Support**: Available 24/7 for urgent production support, 10:00 AM – 7:00 PM IST for general operations.
+
+## Publications & Engineering Insights
+- Why Business Websites Don't Generate Leads: https://www.ameroids.in/blog/why-business-websites-dont-generate-leads
+- What Is Actually Making Your Website Slow: https://www.ameroids.in/blog/what-is-actually-making-your-website-slow
+- Custom Software vs. Ready-Made Solutions: https://www.ameroids.in/blog/custom-software-vs-ready-made
+- Spending Money on AI Without Automating: https://www.ameroids.in/blog/spending-money-on-ai-without-automating
+- Is Your Business Website Actually Secure: https://www.ameroids.in/blog/is-your-business-website-actually-secure
+- Mobile Experience Matters More Than Ever: https://www.ameroids.in/blog/mobile-experience-matters-more

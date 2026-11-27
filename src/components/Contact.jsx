@@ -20,9 +20,9 @@ const infoItems = [
     icon: 'pin',
     label: 'Visit Us',
     lines: [
-      company.address.line1,
-      [company.address.line2, company.address.city, company.address.country].filter(Boolean).join(', ')
-    ].filter(Boolean),
+      `${company.address.line1}, ${company.address.city}`,
+      `${company.address.state}, ${company.address.country} - ${company.address.postalCode}`,
+    ],
   },
 ]
 

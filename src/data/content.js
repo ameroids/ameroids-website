@@ -1,27 +1,30 @@
 export const company = {
-  name: 'Ameroids Tech Studio',
-  legalName: 'Ameroids Tech Studio', 
+  name: 'AmeRoids Tech Studio',
+  legalName: 'AmeRoids Tech Studio', 
   tagline: 'Building Digital Experiences. Powering Businesses with AI.',
-  established: 2026, 
+  established: 2024, 
   headline: 'Transform Your Business with Modern Technology',
   subheadline:
-    'At Ameroids Tech Studio, we help businesses grow through innovative websites, custom software solutions, AI automation, and digital transformation. From startups to enterprises, we build scalable technology that drives real business results.',
+    'At AmeRoids Tech Studio, based in Indore, India, we help businesses grow through innovative websites, custom software solutions, AI automation, and digital transformation. From startups to enterprises, we build scalable technology that drives real business results.',
   phone: '+91 7223861653', 
   phoneAlt: '', 
   email: 'ameroidstechstudio@gmail.com', 
   address: {
-    line1: 'Indore, Saifee Nagar', 
-    line2: '',
-    city: '',
-    country: '',
+    line1: 'Saifee Nagar', 
+    line2: 'Manik Bagh / Khatiwala Tank Area',
+    city: 'Indore',
+    state: 'Madhya Pradesh',
+    country: 'India',
+    postalCode: '452014',
+    fullFormatted: 'Saifee Nagar, Indore, Madhya Pradesh 452014, India',
   },
   hours: 'Monday – Saturday · 10:00 AM – 7:00 PM (IST)',
   mapEmbedUrl:
-    'https://www.google.com/maps?q=Indore&output=embed', 
+    'https://www.google.com/maps?q=Saifee+Nagar+Indore&output=embed', 
   social: {
-    linkedin: '#', 
+    linkedin: 'https://www.linkedin.com/company/ameroids-tech-studio', 
     facebook: '#',
-    instagram: '#',
+    instagram: 'https://www.instagram.com/ameroids.in',
   },
 }
 
@@ -42,15 +45,15 @@ export const about = {
   eyebrow: 'Who We Are',
   title: 'Helping businesses embrace the digital future',
   paragraphs: [
-    "Ameroids Tech Studio is a technology startup focused on helping businesses embrace the digital future. We specialize in designing and developing modern websites, custom software, AI-powered automation systems, and business management solutions.",
-    "Our mission is to simplify business operations through technology while delivering products that are fast, secure, scalable, and user-friendly. Whether you're launching a startup, digitizing your existing business, or automating repetitive tasks using Artificial Intelligence, we provide end-to-end solutions tailored to your needs.",
+    "AmeRoids Tech Studio is an Indore-based technology agency specializing in modern web development, custom software solutions (ERP & CRM), and intelligent AI-powered business automation.",
+    "Our mission is to simplify business operations through scalable technology that is fast, secure, and user-friendly. Headquartered in Saifee Nagar, Indore (Madhya Pradesh), we partner with startups, local businesses, and global enterprises to engineer high-performance digital products and automate repetitive workflows using Artificial Intelligence.",
   ],
   pillars: [
     { title: 'Mission', text: 'To empower businesses with innovative technology solutions that simplify operations, improve efficiency, and accelerate digital growth.' },
-    { title: 'Vision', text: 'To become a trusted global technology partner known for delivering impactful software, intelligent automation, and exceptional digital experiences.' },
+    { title: 'Vision', text: 'To become a globally recognized technology partner known for delivering impactful software, intelligent automation, and exceptional digital experiences.' },
     { title: 'Approach', text: 'Customer-centric focus with secure development practices and fast project delivery.' },
   ],
-  signatory: { name: 'Ameroids Tech Studio', role: 'Founding Team' }, 
+  signatory: { name: 'AmeRoids Tech Studio', role: 'Founding Team · Indore, India' }, 
 }
 
 export const milestones = [
@@ -256,28 +259,36 @@ export const testimonials = [
 
 export const faqs = [
   {
-    q: 'Do you build custom software or use templates?',
-    a: 'We specialize in custom software development tailored to your specific business requirements, ensuring scalability and performance.',
+    q: 'Where is AmeRoids Tech Studio located?',
+    a: 'AmeRoids Tech Studio is headquartered in Saifee Nagar, Indore, Madhya Pradesh 452014, India. We serve clients locally in Indore, across Madhya Pradesh and India, as well as international businesses across the globe.',
   },
   {
-    q: 'What technologies do you use?',
-    a: 'We use a modern technology stack including React, Node.js, Python for AI, and various cloud platforms depending on the project needs.',
+    q: 'What core services does AmeRoids Tech Studio offer?',
+    a: 'We specialize in: 1) High-Performance Website Development (E-commerce, Portfolios, Corporate sites, Web Apps), 2) Custom Software Development (ERP, CRM, School & Hospital Management Systems, Billing/POS), 3) AI Automation & Intelligent Agents (Chatbots, WhatsApp/Email automation, Workflow automation), 4) Cloud Infrastructure & Hosting, and 5) UI/UX Design.',
   },
   {
-    q: 'Do you provide ongoing support?',
-    a: 'Yes, we offer ongoing maintenance and support to ensure your application runs smoothly and stays up-to-date with the latest technologies.',
+    q: 'How can I contact AmeRoids Tech Studio?',
+    a: 'You can contact AmeRoids Tech Studio by phone or WhatsApp at +91 7223861653, by email at ameroidstechstudio@gmail.com, or through our website contact form. Our office hours are Monday to Saturday, 10:00 AM – 7:00 PM IST.',
   },
   {
-    q: 'Can you integrate AI into our existing systems?',
-    a: 'Absolutely. We specialize in AI automation, including chatbots, process automation, and data processing integrations for existing workflows.',
+    q: 'Does AmeRoids Tech Studio build custom software or use pre-made templates?',
+    a: 'We build tailored, custom software from the ground up to match your exact business workflow. Every solution is architected for speed, enterprise security, and long-term scalability without restrictive template limitations.',
   },
   {
-    q: 'How long does a typical project take?',
-    a: 'Project timelines vary based on complexity, but we always strive for fast project delivery while maintaining high-quality standards.',
+    q: 'What technologies does AmeRoids Tech Studio work with?',
+    a: 'Our engineering stack includes React, Next.js, Node.js, Python (FastAPI/Django) for AI & ML, PostgreSQL, MongoDB, Redis, Docker, and major cloud providers including AWS, Google Cloud, and Azure.',
   },
   {
-    q: 'Do you work with startups?',
-    a: 'Yes, we work with businesses of all sizes, from startups to enterprises across various industries like Healthcare, Education, Retail, and more.',
+    q: 'Can AmeRoids Tech Studio build custom AI agents and automate business processes?',
+    a: 'Yes. We build custom AI agents, automated customer support bots, lead qualification pipelines, and WhatsApp & CRM workflow automations that eliminate repetitive manual work and boost operational efficiency.',
+  },
+  {
+    q: 'Do you work with startups and businesses outside of Indore?',
+    a: 'Yes, while we are proud to be based in Indore, we serve clients ranging from early-stage startups to established enterprises across India, the US, Europe, and the Middle East.',
+  },
+  {
+    q: 'Do you provide ongoing maintenance, support, and server monitoring?',
+    a: 'Yes, we provide continuous technical support, 99.9% uptime server management, regular security updates, and performance optimizations to ensure your digital systems operate smoothly around the clock.',
   },
 ]
 

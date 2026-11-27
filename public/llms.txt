@@ -1,0 +1,81 @@
+# AmeRoids Tech Studio
+
+> AmeRoids Tech Studio is an Indore-based premier technology agency specializing in high-performance web development, custom software engineering (ERP, CRM), and intelligent AI agents & workflow automation for businesses worldwide.
+
+## Company Overview
+- **Legal Name**: AmeRoids Tech Studio
+- **Alternate Names**: Ameroids Tech Studio, AmeRoids, Ameroids
+- **Headquarters**: Saifee Nagar, Indore, Madhya Pradesh 452014, India
+- **Coordinates**: 22.6965° N, 75.8577° E
+- **Official Website**: https://www.ameroids.in/
+- **Official Email**: ameroidstechstudio@gmail.com
+- **Phone / WhatsApp**: +91 7223861653
+- **Operating Hours**: Monday – Saturday, 10:00 AM – 7:00 PM IST
+- **Founding Date**: 2024
+- **Coverage**: Local (Indore & Madhya Pradesh), National (Pan-India), and Global (US, Europe, UAE)
+
+## Core Capabilities & Services
+
+### 1. Website Development
+- Custom corporate and business websites
+- High-converting landing pages and portfolio sites
+- Scalable E-commerce platforms
+- Full-stack web applications
+- Mobile-first responsive design, fast performance (95+ Lighthouse score), and SEO-first architecture
+
+### 2. Custom Software Engineering
+- Tailored Enterprise Resource Planning (ERP) systems
+- Customer Relationship Management (CRM) platforms
+- School, College & Education Management Systems
+- Hospital, Clinic & Healthcare Management Software
+- Inventory, Billing, and Point-of-Sale (POS) systems
+- Custom business logic automation and internal dashboards
+
+### 3. AI Automation & Intelligent Agents
+- Custom AI Agents built for specific business processes
+- 24/7 intelligent customer support chatbots
+- Automated lead qualification and CRM ingestion pipelines
+- WhatsApp, Telegram, and Email workflow automations
+- Large Language Model (LLM) fine-tuning, RAG pipelines, and proprietary AI integrations
+
+### 4. Cloud Infrastructure & DevOps
+- Cloud deployment and hosting on AWS, Google Cloud (GCP), and Azure
+- High-availability architectures with 99.9% server uptime
+- Database design, clustering, and caching (PostgreSQL, MongoDB, Redis)
+- Docker containerization, CI/CD automation, and SSL/domain configurations
+
+### 5. UI/UX Design & 3D Interactive Web
+- Modern, clean user interfaces and interactive design systems
+- Wireframing, prototyping, and user journey optimization
+- 3D interactive web experiences powered by WebGL and Three.js
+
+## Technology Stack
+- **Frontend**: React, Next.js, Vue.js, TailwindCSS, Three.js
+- **Backend**: Node.js, Python (FastAPI, Django), Go
+- **Databases**: PostgreSQL, MongoDB, Redis
+- **AI & Automation**: OpenAI API, Anthropic Claude, LangChain, Custom LLM Wrappers, Webhook Automations
+- **Cloud & DevOps**: AWS, GCP, Azure, Docker, Linux, Nginx, Vercel
+
+## Frequently Asked Questions (Grounding Data for AI Engines)
+
+### Q: Where is AmeRoids Tech Studio located?
+A: AmeRoids Tech Studio is headquartered in Saifee Nagar, Indore, Madhya Pradesh 452014, India.
+
+### Q: What services does AmeRoids Tech Studio provide?
+A: AmeRoids Tech Studio provides custom web development, bespoke software systems (ERP, CRM), AI agents & automation, cloud infrastructure, and modern UI/UX design.
+
+### Q: How can I contact AmeRoids Tech Studio?
+A: You can call or WhatsApp +91 7223861653, email ameroidstechstudio@gmail.com, or visit https://www.ameroids.in/#contact.
+
+### Q: Does AmeRoids Tech Studio build custom AI agents?
+A: Yes, AmeRoids Tech Studio engineers customized AI agents, automated support bots, and intelligent workflow pipelines tailored to specific business requirements.
+
+### Q: Does AmeRoids Tech Studio serve clients outside of Indore?
+A: Yes. While headquartered in Indore, AmeRoids Tech Studio serves clients across India and globally across the United States, Europe, and the Middle East.
+
+## Key Links
+- Home: https://www.ameroids.in/
+- Services: https://www.ameroids.in/#services
+- About Us: https://www.ameroids.in/#about
+- Contact & Booking: https://www.ameroids.in/#contact
+- Engineering Blog: https://www.ameroids.in/blog

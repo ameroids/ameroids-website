@@ -29,7 +29,7 @@ export default function Footer() {
       <div className="container footer__grid">
         <div className="footer__brand">
           <div className="footer__logo">
-            <img src="/final-logo1.png" alt="" height="64" />
+            <img src="/final-logo1.png" alt="AmeRoids Tech Studio Logo" height="64" />
             <div>
               <strong>{company.name}</strong>
               <small>{company.tagline}</small>
@@ -38,6 +38,11 @@ export default function Footer() {
           <p>
             Building Digital Experiences. Powering Businesses with AI.
           </p>
+          <div style={{ fontSize: '0.85rem', opacity: 0.8, display: 'flex', flexDirection: 'column', gap: '4px', margin: '0.75rem 0' }}>
+            <span>📍 Saifee Nagar, Indore, Madhya Pradesh 452014, India</span>
+            <span>📞 <a href="tel:+917223861653" style={{ color: 'inherit', textDecoration: 'none' }}>+91 7223861653</a></span>
+            <span>✉️ <a href="mailto:ameroidstechstudio@gmail.com" style={{ color: 'inherit', textDecoration: 'none' }}>ameroidstechstudio@gmail.com</a></span>
+          </div>
           <div className="footer__socials">
             <a href="#twitter" aria-label="Twitter"><Icon name="twitter" size={20} /></a>
             <a href="#linkedin" aria-label="LinkedIn"><Icon name="linkedin" size={20} /></a>

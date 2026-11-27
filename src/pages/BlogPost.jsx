@@ -79,14 +79,24 @@ export default function BlogPost() {
       "description": article.description,
       "author": {
         "@type": "Organization",
-        "name": "AmeRoids Tech Studio"
+        "name": "AmeRoids Tech Studio",
+        "url": "https://www.ameroids.in/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "AmeRoids Tech Studio",
+        "url": "https://www.ameroids.in/",
         "logo": {
           "@type": "ImageObject",
           "url": "https://www.ameroids.in/final-logo.png"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Saifee Nagar",
+          "addressLocality": "Indore",
+          "addressRegion": "Madhya Pradesh",
+          "postalCode": "452014",
+          "addressCountry": "India"
         }
       },
       "datePublished": article.date,

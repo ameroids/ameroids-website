@@ -1,15 +1,15 @@
 export const knowledgeBase = [
   {
     tags: ["hello", "hi", "hey", "greetings", "morning"],
-    response: "Hello! I am Elara, the AI assistant for Ameroids Tech Studio. I've analyzed our entire database and I'm ready to help you with anything from our services and pricing to deep technical questions. What can I assist you with today?"
+    response: "Hello! I am Elara, the AI assistant for AmeRoids Tech Studio. I've analyzed our entire database and I'm ready to help you with anything from our services and pricing to our Indore headquarters and technical expertise. What can I assist you with today?"
   },
   {
-    tags: ["who are you", "what are you", "elara", "chatgpt", "ai", "bot"],
-    response: "I am Elara, a highly advanced local AI assistant built specifically for Ameroids Tech Studio. Unlike standard chatbots, I process your requests using a local intelligence engine to fetch deep insights about our company, tech stack, and services without relying on external APIs."
+    tags: ["who are you", "what are you", "elara", "chatgpt", "ai", "bot", "ameroids"],
+    response: "I am Elara, an advanced AI assistant built specifically for AmeRoids Tech Studio. AmeRoids Tech Studio is a modern technology studio based in Saifee Nagar, Indore, specializing in custom software development, web applications, and AI agent automation."
   },
   {
     tags: ["services", "what do you do", "offerings", "build", "create", "help"],
-    response: "Ameroids Tech Studio is a full-cycle software agency. Our primary services include:\n\n1. Custom Software Development (Web, Mobile, Desktop)\n2. Artificial Intelligence Integration (LLMs, Automations)\n3. Cloud Infrastructure & DevOps (AWS, GCP, Azure)\n4. UI/UX Design & 3D Web Experiences (WebGL, Three.js)\n5. High-Performance E-Commerce Solutions\n\nWe don't just write code; we engineer scalable businesses."
+    response: "AmeRoids Tech Studio is a full-cycle technology agency based in Indore, India. Our primary services include:\n\n1. Custom Software Development (ERP, CRM, School & Hospital Systems)\n2. Artificial Intelligence Integration & AI Agents (LLMs, Workflow Automations)\n3. High-Performance Web Development (Corporate, E-Commerce, SaaS Portals)\n4. Cloud Infrastructure & DevOps (AWS, GCP, Azure, 99.9% Uptime)\n5. UI/UX Design & 3D Interactive Experiences (WebGL, Three.js)\n\nWe engineer scalable digital solutions for startups and enterprises worldwide."
   },
 
   {
@@ -17,12 +17,12 @@ export const knowledgeBase = [
     response: "We pride ourselves on using a cutting-edge, enterprise-grade tech stack:\n\n• Frontend: React, Next.js, Vue.js, TailwindCSS, Three.js (for 3D)\n• Backend: Node.js, Python (FastAPI/Django), Go\n• Database: PostgreSQL, MongoDB, Redis\n• Cloud/DevOps: AWS, Docker, Kubernetes, CI/CD pipelines\n\nWe choose the right tool for your specific architecture to ensure maximum performance."
   },
   {
-    tags: ["contact", "email", "phone", "address", "location", "meet", "reach"],
-    response: "We'd love to discuss your project! \n\n📍 Location: Saifee Nagar, Indore\n📧 Email: ameroidstechstudio@gmail.com\n📞 Phone: +91-7223861653\n\nYou can also use the contact form at the bottom of our website to send us a direct message."
+    tags: ["contact", "email", "phone", "address", "location", "meet", "reach", "where", "indore", "saifee"],
+    response: "We'd love to discuss your project! \n\n📍 Location: Saifee Nagar, Indore, Madhya Pradesh 452014, India\n📧 Email: ameroidstechstudio@gmail.com\n📞 Phone/WhatsApp: +91-7223861653\n⏰ Hours: Monday - Saturday, 10:00 AM - 7:00 PM IST\n\nYou can also use the contact form at the bottom of our website to send us a direct message."
   },
   {
     tags: ["founder", "team", "ceo", "who owns", "about us"],
-    response: "Ameroids Tech Studio was founded by a team of passionate engineers dedicated to pushing the boundaries of what's possible on the web. We are a tight-knit group of senior developers, AI researchers, and designers who treat every client project like our own startup."
+    response: "AmeRoids Tech Studio was founded by a team of passionate engineers and AI specialists based in Indore. We are a tight-knit group of senior developers, AI researchers, and designers dedicated to building high-performance software and AI systems for businesses across India and globally."
   },
   {
     tags: ["process", "how it works", "workflow", "steps", "timeline"],
